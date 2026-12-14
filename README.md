@@ -1,5 +1,5 @@
 ## BitLife Unlocker ~
-> **Version:** 3.28
+> **Version:** 3.29
 ## Download
 
 **[Download from Releases](https://github.com/RwalDev/Bitlife-Unlocker/releases)**
